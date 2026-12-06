@@ -3,5 +3,6 @@
 ![Cute Picture](./spongebob.jpg)
 
 <audio controls>
-  <source src="./music.mp3" type="audio/mpeg">
+  <source src=".//Rodwave - Rags2Riches (fries & Chicken Parody) Lyrics.mp3
+" type="audio/mpeg">
 </audio>
