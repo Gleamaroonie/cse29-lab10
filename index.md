@@ -2,6 +2,6 @@
 
 ![Cute Picture](./spongebob.jpg)
 
-<audio controls autoplay loop>
+<audio controls>
   <source src="./music.mp3" type="audio/mpeg">
 </audio>
