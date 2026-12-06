@@ -2,7 +2,6 @@
 
 ![Cute Picture](./spongebob.jpg)
 
-<audio controls>
+<audio controls autoplay loop>
   <source src="./music.mp3" type="audio/mpeg">
-  Your browser does not support audio.
 </audio>
