@@ -2,7 +2,7 @@
 
 ![Cute Picture](./spongebob.jpg)
 
-![Gif](./catdancing2)
+![Gif](./catdancing2.gif)
 
 <audio controls>
   <source src=".//Rodwave - Rags2Riches (fries & Chicken Parody) Lyrics.mp3
