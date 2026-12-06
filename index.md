@@ -5,6 +5,6 @@
 ![Gif](./catdancing2.gif)
 
 <audio controls>
-  <source src=".//Rodwave - Rags2Riches (fries & Chicken Parody) Lyrics.mp3
+  <source src=".//Rodwave - Rags2Riches (fries & Chicken Parody) Lyrics-[AudioTrimmer.com].mp3
 " type="audio/mpeg">
 </audio>
